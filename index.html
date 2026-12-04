@@ -64,7 +64,7 @@ h2.t{font:400 clamp(44px,12vw,62px)/1.1 "Pinyon Script",cursive;margin:0 0 26px}
 <section class="stage"><p class="caps">A special invitation from</p><h1>Ashif &amp; Afsana</h1>
 <div class="scene" id="scene"><img class="reveal" src="images/invitation.webp" alt="Ashif Ali and Afsana wedding invitation"><button class="env" id="env" aria-label="Open the wedding invitation"><span class="eb"></span><span class="fl"></span><span class="fr"></span></button></div>
 <p class="caps tap" id="tap">Tap the envelope to open</p>
-<div class="after" id="after"><p class="caps">Join us at</p><p class="sc">Shamil Mahal</p><p class="caps">Saturday, 2 January 2027 · Nikah after Asar</p><p class="caps cue">Scroll ↓</p></div></section>
+<div class="after" id="after"><p class="caps">Join us at</p><p class="sc">Shamil Mahal Kovvapuram, Kunhimangalam</p><p class="caps">Saturday, 2 January 2027 · Nikah after Asar</p><p class="caps cue">Scroll ↓</p></div></section>
 
 <div class="rest" id="rest">
 <section class="sec dk"><div class="in rv"><div class="card"><p class="ar" style="font-size:30px;margin:0;color:var(--b)" dir="rtl">بسم الله الرحمن الرحيم</p>
@@ -80,12 +80,12 @@ h2.t{font:400 clamp(44px,12vw,62px)/1.1 "Pinyon Script",cursive;margin:0 0 26px}
 <p class="lg"><b style="color:var(--g)">2</b> · Nikah after Asar<br><b style="color:var(--g)">3</b> · Reception</p></div></div></section>
 
 <section class="sec"><div class="in rv"><h2 class="t">The Celebrations</h2><div class="ev">
-<div class="ec"><p class="caps cp">Nikah</p><p class="d">02</p><h3>Saturday</h3><p class="caps" style="font-size:11px">January 2027</p><div class="orn"></div><p>After Asar</p><p>Shamil Mahal, Bride’s Residence</p></div>
-<div class="ec"><p class="caps cp">Reception</p><p class="d">03</p><h3>Sunday</h3><p class="caps" style="font-size:11px">January 2027</p><div class="orn"></div><p>Shamil Mahal, Bride’s Residence</p></div></div></div></section>
+<div class="ec"><p class="caps cp">Nikah</p><p class="d">02</p><h3>Saturday</h3><p class="caps" style="font-size:11px">January 2027</p><div class="orn"></div><p>After Asar</p><p>Shamil Mahal Kovvapuram, Kunhimangalam · Bride’s Residence</p></div>
+<div class="ec"><p class="caps cp">Reception</p><p class="d">03</p><h3>Sunday</h3><p class="caps" style="font-size:11px">January 2027</p><div class="orn"></div><p>Shamil Mahal Kovvapuram, Kunhimangalam · Bride’s Residence</p></div></div></div></section>
 
-<section class="sec dk" style="background:var(--iv);color:var(--b)"><div class="in rv"><p class="caps" style="color:#8a2a45">Join us at</p><p class="venue">Shamil Mahal</p><p style="margin:0 0 26px;font-size:22px">Bride’s Residence</p>
+<section class="sec dk" style="background:var(--iv);color:var(--b)"><div class="in rv"><p class="caps" style="color:#8a2a45">Join us at</p><p class="venue">Shamil Mahal Kovvapuram, Kunhimangalam</p><p style="margin:0 0 26px;font-size:22px">Bride’s Residence</p>
 <a class="btn f" target="_blank" rel="noopener" href="https://www.google.com/maps/place/12%C2%B003'38.9%22N+75%C2%B014'35.9%22E/@12.0607967,75.2407418,17z/data=!3m1!4b1!4m4!3m3!8m2!3d12.0607967!4d75.2433167?hl=en">View location</a>
-<a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ashif+%26+Afsana+-+Nikah&dates=20270102T110000Z/20270102T123000Z&location=Shamil+Mahal&details=Nikah+after+Asar.+Reception+on+3+January.">Add to calendar</a>
+<a class="btn" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ashif+%26+Afsana+-+Nikah&dates=20270102T110000Z/20270102T123000Z&location=Shamil+Mahal%2C+Kovvapuram%2C+Kunhimangalam&details=Nikah+after+Asar.+Reception+on+3+January.">Add to calendar</a>
 <p class="caps" style="margin:64px 0 0;color:#8a2a45">Counting down to the Nikah</p><div class="cdw" id="cd"></div>
 <h2 class="t">Your presence and duas mean the world to us</h2><a class="btn" id="wa" target="_blank" rel="noopener" href="#">Share on WhatsApp</a></div></section>
 <footer class="sec dk" style="padding:46px 20px 90px"><p class="caps" style="color:var(--g)">Ashif &amp; Afsana · 02.01.2027</p><a class="credit" href="https://www.instagram.com/zanat_by_ruxda/" target="_blank" rel="noopener"><span class="by">Designed by</span><span class="ig">@zanat_by_ruxda</span></a></footer></div>
@@ -96,7 +96,7 @@ function $(i){return document.getElementById(i)}
 var c="",i;["M","T","W","T","F","S","S"].forEach(function(l){c+="<b>"+l+"</b>"});for(i=0;i<4;i++)c+="<span></span>";for(i=1;i<=31;i++)c+='<span'+(i==2||i==3?' class="on"':'')+'>'+i+'</span>';$("cg").innerHTML=c;
 var T=Date.UTC(2027,0,2,11,0);
 function tk(){var v=Math.max(0,T-Date.now()),f=function(n,l){return'<div><b>'+n+'</b><span>'+l+'</span></div>'};$("cd").innerHTML=f(Math.floor(v/864e5),"Days")+f(Math.floor(v%864e5/36e5),"Hours")+f(Math.floor(v%36e5/6e4),"Mins")+f(Math.floor(v%6e4/1e3),"Secs")}tk();setInterval(tk,1000);
-$("wa").href="https://wa.me/?text="+encodeURIComponent("You are warmly invited to the wedding of Ashif & Afsana. Nikah on 2 January 2027 after Asar, Reception on 3 January, Shamil Mahal. "+location.href);
+$("wa").href="https://wa.me/?text="+encodeURIComponent("You are warmly invited to the wedding of Ashif & Afsana. Nikah on 2 January 2027 after Asar, Reception on 3 January, Shamil Mahal Kovvapuram, Kunhimangalam. "+location.href);
 var A=$("bgm"),M=$("mu"),has=function(){return!!A.getAttribute("src")};
 function pl(){if(!has())return;var p=A.play();M.classList.remove("off");if(p&&p.catch)p.catch(function(){M.classList.add("off")})}
 M.onclick=function(){if(A.paused){pl()}else{A.pause();M.classList.add("off")}};
